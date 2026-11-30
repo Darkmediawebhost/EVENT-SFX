@@ -28,7 +28,7 @@ export const MenuPageSection: React.FC<MenuPageSectionProps> = ({
         : 'I would like to inquire about your special effects menu (01–12).';
 
     return `${EVENTFX_INFO.whatsappUrl}?text=${encodeURIComponent(
-      `Hi Event SFX (Sandesh SFX),\n${listText}`
+      `Hi Event SFX,\n${listText}`
     )}`;
   }, [selectedFx]);
 

@@ -32,10 +32,10 @@ const PAGE_HEADERS: Record<
   { kicker: string; title: string; subtitle: string }
 > = {
   about: {
-    kicker: 'EVENT FX BY SANDESH SFX • 5+ YEARS EXPERIENCE',
+    kicker: 'EVENT FX • 5+ YEARS EXPERIENCE',
     title: 'ABOUT OUR TEAM & SAFETY LEGACY',
     subtitle:
-      'Founded by Sandesh Padubidri in Karnataka—5+ years of music-synchronized pyrotechnics and atmospheric stage engineering.',
+      'Based in Karnataka—5+ years of music-synchronized pyrotechnics and atmospheric stage engineering.',
   },
   menu: {
     kicker: 'THE MENU',
@@ -190,7 +190,7 @@ export default function App() {
                         5+ YEARS OF SAFE, MUSIC-SYNCED PYRO &amp; STAGE FX
                       </h2>
                       <p className="font-body-md text-body-md text-on-surface-variant max-w-2xl">
-                        Led by Sandesh Padubidri, Event FX delivers indoor-safe Sparkular fountains,
+                        Event FX delivers indoor-safe Sparkular fountains,
                         850 PSI CO2 smoke jets, RGB laser domes, and floral blasts for weddings,
                         college fests, and stadium concerts across India.
                       </p>
@@ -276,7 +276,7 @@ export default function App() {
                         <div className="flex flex-col sm:flex-row gap-3">
                           <a
                             href={`${EVENTFX_INFO.whatsappUrl}?text=${encodeURIComponent(
-                              'Hi Event FX by Sandesh SFX! I would like to inquire about stage special effects for my upcoming event.'
+                              'Hi Event FX! I would like to inquire about stage special effects for my upcoming event.'
                             )}`}
                             target="_blank"
                             rel="noopener noreferrer"

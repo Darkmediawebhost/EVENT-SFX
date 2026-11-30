@@ -4,7 +4,7 @@ import { EVENTFX_INFO } from '../data/eventFxData';
 
 export const SocialToggleWidget: React.FC = () => {
   const whatsappHref = `${EVENTFX_INFO.whatsappUrl}?text=${encodeURIComponent(
-    'Hi Event FX by Sandesh SFX, I would like to inquire about special effects for my upcoming event.'
+    'Hi Event FX, I would like to inquire about special effects for my upcoming event.'
   )}`;
 
   return (

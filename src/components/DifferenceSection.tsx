@@ -20,7 +20,7 @@ const COMPARISON_ROWS = [
   {
     feature: 'On-Site Execution',
     standard: 'Drop-off equipment without dedicated tech',
-    eventFx: 'Trained Sandesh SFX crew handling setup, firing & wrap',
+    eventFx: 'Trained Event FX crew handling setup, firing & wrap',
   },
   {
     feature: 'Track Record',
@@ -145,7 +145,7 @@ export const DifferenceSection: React.FC<DifferenceSectionProps> = ({ onNavigate
               <tr className="border-b border-white/[0.08] text-xs font-bold uppercase tracking-[0.1em] text-on-surface-variant">
                 <th className="py-4 px-6">Production Factor</th>
                 <th className="py-4 px-6">Standard Rental Gear</th>
-                <th className="py-4 px-6 text-primary">Event SFX (by Sandesh SFX)</th>
+                <th className="py-4 px-6 text-primary">Event SFX</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-white/[0.06] text-sm">

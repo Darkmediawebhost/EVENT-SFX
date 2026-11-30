@@ -150,8 +150,7 @@ export const VIDEO_REELS: VideoReelItem[] = [
 
 export const EVENTFX_INFO = {
   brand: 'EVENT FX',
-  subtitle: 'By Sandesh SFX',
-  founder: 'Sandesh Padubidri',
+  subtitle: 'Event Special Effects',
   established: '5+ Years',
   address: 'Ground Floor, Anantha Towers, NH 66, Padubidri, Karnataka 574111, India',
   phonePrimary: '+91 87922 48494',

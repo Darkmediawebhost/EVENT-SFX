@@ -29,13 +29,13 @@ export const Footer: React.FC<FooterProps> = ({ onSelectPage }) => {
               )}
             </div>
             <p className="font-body-md text-body-md text-on-surface-variant max-w-sm">
-              Event FX (by Sandesh SFX), backed by {EVENTFX_INFO.established} of live stage
+              Event FX, backed by {EVENTFX_INFO.established} of live stage
               experience. Turning weddings, concerts, and festivals into unforgettable spectacles
               with safe, music-synchronized special effects.
             </p>
             <div className="flex items-center gap-space-md pt-space-xs">
               <div className="px-space-sm py-1 rounded bg-surface-container-high font-label-sm text-label-sm text-primary uppercase">
-                5+ Years • Sandesh SFX
+                5+ Years • Event FX
               </div>
               <div className="px-space-sm py-1 rounded bg-surface-container-high font-label-sm text-label-sm text-primary uppercase">
                 Safety-First Pyro
@@ -131,7 +131,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectPage }) => {
 
         <div className="pt-space-lg border-t border-white/[0.06] flex flex-col md:flex-row items-center justify-between gap-space-md bg-surface-container-lowest">
           <p className="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">
-            © {new Date().getFullYear()} EVENT FX BY SANDESH SFX. ALL RIGHTS RESERVED.
+            © {new Date().getFullYear()} EVENT FX. ALL RIGHTS RESERVED.
           </p>
           <div className="flex items-center gap-space-lg font-label-sm text-label-sm uppercase text-on-surface-variant">
             <button

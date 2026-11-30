@@ -25,7 +25,7 @@ export const SpecBuilderSection: React.FC<SpecBuilderSectionProps> = ({
 
   const whatsappHref = useMemo(() => {
     const lines = [
-      'Hi Event SFX (Sandesh SFX),',
+      'Hi Event SFX,',
       `Event Type: ${eventType}`,
       name.trim() ? `Name: ${name.trim()}` : null,
       phone.trim() ? `Phone: ${phone.trim()}` : null,

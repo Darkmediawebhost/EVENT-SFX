@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import { motion } from 'motion/react';
-import { EVENTFX_INFO } from '../data/eventFxData';
 
 interface AboutSectionProps {
   expanded?: boolean;
@@ -8,7 +7,7 @@ interface AboutSectionProps {
 }
 
 const ABOUT_PILLARS = [
-  { stat: '5+ YRS', label: 'Founded by Sandesh Padubidri in Karnataka' },
+  { stat: '5+ YRS', label: 'Live stage experience across Karnataka' },
   { stat: '20+ ACTS', label: 'Celebrity Concerts, Live Bands & Grand Weddings' },
   { stat: 'PAN-INDIA', label: 'Custom Choreography, Rigging & Live Execution' },
 ];
@@ -16,7 +15,7 @@ const ABOUT_PILLARS = [
 const MILESTONES = [
   {
     year: 'YEAR 1',
-    title: 'Sandesh SFX Founded in Karnataka',
+    title: 'Event FX Founded in Karnataka',
     detail:
       'Launched in Padubidri with custom stage pyrotechnics and atmospheric rigging for regional tours and cultural festivals.',
   },
@@ -76,14 +75,13 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
       >
         <div className="lg:col-span-6 flex flex-col gap-space-sm">
           <span className="font-label-md text-label-md uppercase tracking-[0.2em] text-[#e50914]">
-            ABOUT US • EVENT FX BY SANDESH SFX
+            ABOUT US • EVENT FX
           </span>
           <h2 className="font-headline-lg text-headline-lg uppercase text-[#121317]">
             CRAFTING LIVE SPECTACLES FOR 5+ YEARS
           </h2>
           <p className="font-body-md text-body-md text-[#4b5563] max-w-xl pt-space-xs">
-            Founded by <strong className="text-[#121317]">{EVENTFX_INFO.founder}</strong> in
-            Padubidri, Karnataka, <strong className="text-[#121317]">EVENT FX</strong> transforms
+            Based in Padubidri, Karnataka, <strong className="text-[#121317]">EVENT FX</strong> transforms
             weddings, celebrity concerts, college fests, and mega-festivals into breathtaking
             moments. Every Sparkular fountain, CO2 smoke blast, and laser dome is custom-timed to
             music, choreography, and strict safety protocols.
@@ -217,7 +215,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
             <div className="flex items-center gap-space-xs">
               <span className="w-3 h-3 rounded-full bg-primary-container animate-pulse" />
               <span className="font-label-md text-label-md uppercase tracking-wider text-white">
-                SANDESH SFX // LIVE CUE CONSOLE
+                EVENT FX // LIVE CUE CONSOLE
               </span>
             </div>
             <button

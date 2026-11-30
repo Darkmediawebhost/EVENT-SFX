@@ -39,7 +39,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         >
           <span className="w-2 h-2 rounded-full bg-primary-container animate-ping shrink-0" />
           <span className="font-label-sm text-[10px] sm:text-[11px] uppercase text-primary-fixed tracking-wider sm:tracking-widest truncate">
-            EVENT FX BY SANDESH SFX • 5+ YEARS • PAN-INDIA
+            EVENT FX • 5+ YEARS • PAN-INDIA
           </span>
         </motion.div>
 

@@ -44,7 +44,7 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onSelectPage }) => {
             {!logoError ? (
               <img
                 src="/assets/aistudio/Event_SFX_39bb422a.png"
-                alt="Event FX — Event Special Effects by Sandesh SFX"
+                alt="Event FX — Event Special Effects"
                 onError={() => setLogoError(true)}
                 className="h-9 sm:h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
               />
@@ -54,7 +54,7 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onSelectPage }) => {
                   EVENT <span className="text-primary-container">FX</span>
                 </span>
                 <span className="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant leading-tight">
-                  BY SANDESH SFX
+                  EVENT SPECIAL EFFECTS
                 </span>
               </div>
             )}
