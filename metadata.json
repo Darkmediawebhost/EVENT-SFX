@@ -1,0 +1,6 @@
+{
+  "name": "Event SFX",
+  "description": "Live arena production, pyrotechnics, tour-grade laser arrays, and SMPTE cue control platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
