@@ -29,7 +29,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectPage }) => {
               )}
             </div>
             <p className="font-body-md text-body-md text-on-surface-variant max-w-sm">
-              Event FX, backed by {EVENTFX_INFO.established} of live stage
+              Event SFX, backed by {EVENTFX_INFO.established} of live stage
               experience. Turning weddings, concerts, and festivals into unforgettable spectacles
               with safe, music-synchronized special effects.
             </p>
