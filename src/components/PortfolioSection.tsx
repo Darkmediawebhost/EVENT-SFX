@@ -33,7 +33,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({
         >
           <div className="flex flex-col gap-space-xs">
             <span className="font-label-md text-label-md uppercase tracking-[0.2em] text-[#e50914]">
-              OUR WORKS • POWERED BY EVENT FX
+              OUR WORKS • POWERED BY EVENT SFX
             </span>
             <h2 className="font-headline-lg text-headline-lg uppercase text-[#121317]">
               SIGNATURE SHOWS &amp; CELEBRITY TOURS

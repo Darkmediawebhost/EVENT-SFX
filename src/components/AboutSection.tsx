@@ -15,7 +15,7 @@ const ABOUT_PILLARS = [
 const MILESTONES = [
   {
     year: 'YEAR 1',
-    title: 'Event FX Founded in Karnataka',
+    title: 'Event SFX Founded in Karnataka',
     detail:
       'Launched in Padubidri with custom stage pyrotechnics and atmospheric rigging for regional tours and cultural festivals.',
   },
@@ -35,7 +35,7 @@ const MILESTONES = [
     year: '5+ YRS',
     title: '20+ Celebrity Acts & 1,500+ Shows',
     detail:
-      'Trusted by India’s top music icons, destination wedding planners, and festival directors with 9 AM – 11 PM daily dispatch.',
+      'Trusted by India’s top music icons, destination wedding planners, and festival directors for daily live dispatch.',
   },
 ];
 
@@ -63,7 +63,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
   return (
     <section
       id="about-us"
-      className="w-full px-gutter lg:px-margin py-space-2xl bg-white text-[#121317] scroll-mt-20"
+      className="w-full px-gutter lg:px-margin py-space-2xl bg-white text-[#121317] scroll-mt-20 overflow-x-hidden"
     >
       {/* Top White Editorial Header & Brand Story */}
       <motion.div
@@ -75,13 +75,13 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
       >
         <div className="lg:col-span-6 flex flex-col gap-space-sm">
           <span className="font-label-md text-label-md uppercase tracking-[0.2em] text-[#e50914]">
-            ABOUT US • EVENT FX
+            ABOUT US • EVENT SFX
           </span>
           <h2 className="font-headline-lg text-headline-lg uppercase text-[#121317]">
             CRAFTING LIVE SPECTACLES FOR 5+ YEARS
           </h2>
           <p className="font-body-md text-body-md text-[#4b5563] max-w-xl pt-space-xs">
-            Based in Padubidri, Karnataka, <strong className="text-[#121317]">EVENT FX</strong> transforms
+            Based in Padubidri, Karnataka, <strong className="text-[#121317]">EVENT SFX</strong> transforms
             weddings, celebrity concerts, college fests, and mega-festivals into breathtaking
             moments. Every Sparkular fountain, CO2 smoke blast, and laser dome is custom-timed to
             music, choreography, and strict safety protocols.
@@ -111,16 +111,16 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
       </motion.div>
 
       {/* Safety Protocols (Left White Cards) + High-Contrast Dark Telemetry Console (Right) */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-space-xl items-start min-w-0">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.1, margin: '0px 0px -30px 0px' }}
           transition={{ duration: 0.48, ease: [0.16, 1, 0.3, 1] }}
-          className="lg:col-span-6 flex flex-col gap-space-lg"
+          className="lg:col-span-6 flex flex-col gap-space-lg min-w-0"
         >
           <div className="flex flex-col gap-space-xs">
-            <span className="font-label-md text-label-md uppercase tracking-[0.2em] text-[#e50914]">
+            <span className="font-label-md text-[11px] sm:text-label-md uppercase tracking-[0.14em] sm:tracking-[0.2em] text-[#e50914]">
               WHY PRODUCTIONS TRUST US
             </span>
             <h3 className="font-headline-lg text-headline-lg uppercase text-[#121317]">
@@ -141,13 +141,13 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
               viewport={{ once: true, amount: 0.1 }}
               whileHover={{ x: 4 }}
               transition={{ duration: 0.35, delay: 0.04 }}
-              className="flex items-start gap-space-md p-space-md rounded-xl bg-[#f7f7f9] border border-black/[0.08]"
+              className="flex items-start gap-3 sm:gap-space-md p-3.5 sm:p-space-md rounded-xl bg-[#f7f7f9] border border-black/[0.08] min-w-0"
             >
               <div className="w-10 h-10 rounded-lg bg-[#e50914] flex items-center justify-center shrink-0 text-white shadow-[0_4px_14px_rgba(229,9,20,0.3)]">
                 <span className="material-symbols-outlined">security</span>
               </div>
-              <div className="flex flex-col gap-space-xs">
-                <h4 className="font-headline-sm text-headline-sm text-[#121317]">
+              <div className="flex flex-col gap-space-xs min-w-0">
+                <h4 className="font-headline-sm text-base sm:text-headline-sm leading-snug text-[#121317]">
                   Safety-First Cold Pyro &amp; Dual Shutoffs
                 </h4>
                 <p className="font-body-sm text-body-sm text-[#4b5563]">
@@ -163,13 +163,13 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
               viewport={{ once: true, amount: 0.1 }}
               whileHover={{ x: 4 }}
               transition={{ duration: 0.35, delay: 0.1 }}
-              className="flex items-start gap-space-md p-space-md rounded-xl bg-[#f7f7f9] border border-black/[0.08]"
+              className="flex items-start gap-3 sm:gap-space-md p-3.5 sm:p-space-md rounded-xl bg-[#f7f7f9] border border-black/[0.08] min-w-0"
             >
               <div className="w-10 h-10 rounded-lg bg-[#121317] flex items-center justify-center shrink-0 text-white">
                 <span className="material-symbols-outlined">graphic_eq</span>
               </div>
-              <div className="flex flex-col gap-space-xs">
-                <h4 className="font-headline-sm text-headline-sm text-[#121317]">
+              <div className="flex flex-col gap-space-xs min-w-0">
+                <h4 className="font-headline-sm text-base sm:text-headline-sm leading-snug text-[#121317]">
                   Choreography &amp; Beat-Matched Timing
                 </h4>
                 <p className="font-body-sm text-body-sm text-[#4b5563]">
@@ -185,18 +185,18 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
               viewport={{ once: true, amount: 0.1 }}
               whileHover={{ x: 4 }}
               transition={{ duration: 0.35, delay: 0.16 }}
-              className="flex items-start gap-space-md p-space-md rounded-xl bg-[#f7f7f9] border border-black/[0.08]"
+              className="flex items-start gap-3 sm:gap-space-md p-3.5 sm:p-space-md rounded-xl bg-[#f7f7f9] border border-black/[0.08] min-w-0"
             >
               <div className="w-10 h-10 rounded-lg bg-[#121317] flex items-center justify-center shrink-0 text-white">
                 <span className="material-symbols-outlined">engineering</span>
               </div>
-              <div className="flex flex-col gap-space-xs">
-                <h4 className="font-headline-sm text-headline-sm text-[#121317]">
+              <div className="flex flex-col gap-space-xs min-w-0">
+                <h4 className="font-headline-sm text-base sm:text-headline-sm leading-snug text-[#121317]">
                   Premium Hardware &amp; Dedicated Crew
                 </h4>
                 <p className="font-body-sm text-body-sm text-[#4b5563]">
-                  Maintained out of our Padubidri hub on NH 66, our touring crew manages full
-                  transport, venue coordination, and rapid stage turnaround across India.
+                  Our touring crew manages full transport, venue coordination, and rapid stage
+                  turnaround across India.
                 </p>
               </div>
             </motion.div>
@@ -209,13 +209,13 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.12, margin: '0px 0px -30px 0px' }}
           transition={{ duration: 0.5, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
-          className="lg:col-span-6 flex flex-col bg-[#0d0e12] text-[#e3e2e8] border border-black/15 rounded-2xl p-space-lg shadow-[0_24px_60px_rgba(13,14,18,0.22)] relative overflow-hidden"
+          className="lg:col-span-6 flex flex-col min-w-0 bg-[#0d0e12] text-[#e3e2e8] border border-black/15 rounded-2xl p-4 sm:p-space-lg shadow-[0_24px_60px_rgba(13,14,18,0.22)] relative overflow-hidden"
         >
-          <div className="flex items-center justify-between pb-space-md gap-2">
-            <div className="flex items-center gap-space-xs">
-              <span className="w-3 h-3 rounded-full bg-primary-container animate-pulse" />
-              <span className="font-label-md text-label-md uppercase tracking-wider text-white">
-                EVENT FX // LIVE CUE CONSOLE
+          <div className="flex flex-wrap items-center justify-between pb-space-md gap-2">
+            <div className="flex items-center gap-space-xs min-w-0">
+              <span className="w-3 h-3 rounded-full bg-primary-container animate-pulse shrink-0" />
+              <span className="font-label-md text-[11px] sm:text-label-md uppercase tracking-wider text-white">
+                EVENT SFX // LIVE CUE CONSOLE
               </span>
             </div>
             <button
@@ -246,15 +246,17 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
                 val: `01:44:28:${String(timecodeFrames).padStart(2, '0')} [LOCKED]`,
                 highlight: true,
               },
-              { key: 'CREW_DISPATCH_HUB', val: 'PADUBIDRI NH-66 • INDIA', highlight: true },
+              { key: 'CREW_DISPATCH_HUB', val: 'INDIA • LIVE DISPATCH', highlight: true },
             ].map((row) => (
               <div
                 key={row.key}
-                className="flex items-center justify-between py-2 px-space-sm bg-[#1a1b20] rounded"
+                className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between py-2 px-3 bg-[#1a1b20] rounded min-w-0"
               >
-                <span className="font-body-sm text-body-sm text-[#e9bcb6]">{row.key}</span>
+                <span className="font-body-sm text-[11px] sm:text-body-sm leading-snug text-[#e9bcb6] break-all">
+                  {row.key}
+                </span>
                 <span
-                  className={`font-label-md text-label-md tabular-nums ${
+                  className={`font-label-md text-[11px] sm:text-label-md tabular-nums sm:shrink-0 ${
                     row.highlight ? 'text-primary font-bold' : 'text-white'
                   }`}
                 >
@@ -264,8 +266,8 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
             ))}
           </div>
 
-          <div className="pt-space-md flex items-center justify-between gap-2">
-            <span className="font-label-sm text-label-sm uppercase text-[#e9bcb6]">
+          <div className="pt-space-md flex flex-wrap items-center justify-between gap-2">
+            <span className="font-label-sm text-[11px] sm:text-label-sm uppercase text-[#e9bcb6]">
               5+ YEARS • END-TO-END SFX EXECUTION
             </span>
             <div className="flex items-center gap-space-xs text-primary font-label-sm text-label-sm uppercase shrink-0">

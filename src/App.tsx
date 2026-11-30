@@ -32,7 +32,7 @@ const PAGE_HEADERS: Record<
   { kicker: string; title: string; subtitle: string }
 > = {
   about: {
-    kicker: 'EVENT FX • 5+ YEARS EXPERIENCE',
+    kicker: 'EVENT SFX • 5+ YEARS EXPERIENCE',
     title: 'ABOUT OUR TEAM & SAFETY LEGACY',
     subtitle:
       'Based in Karnataka—5+ years of music-synchronized pyrotechnics and atmospheric stage engineering.',
@@ -56,7 +56,7 @@ const PAGE_HEADERS: Record<
       'Powering mega-concerts, live bands, destination weddings, and cultural festivals for India’s most celebrated artists.',
   },
   contact: {
-    kicker: 'PADUBIDRI NH 66 • OPEN MON–SUN 9 AM – 11 PM',
+    kicker: 'WHATSAPP • CALL • EMAIL',
     title: 'CONTACT US & WHATSAPP BOOKING',
     subtitle:
       'Message us directly on WhatsApp or call +91 87922 48494 / event.sfx0595@gmail.com.',
@@ -184,13 +184,13 @@ export default function App() {
                   <div className="relative z-10 max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
                     <ScrollReveal className="lg:col-span-7 space-y-5">
                       <span className="font-label-md text-label-md uppercase tracking-[0.2em] text-primary">
-                        ABOUT EVENT FX • PADUBIDRI, KARNATAKA
+                        ABOUT EVENT SFX • PADUBIDRI, KARNATAKA
                       </span>
                       <h2 className="font-headline-lg text-headline-lg uppercase text-on-surface">
                         5+ YEARS OF SAFE, MUSIC-SYNCED PYRO &amp; STAGE FX
                       </h2>
                       <p className="font-body-md text-body-md text-on-surface-variant max-w-2xl">
-                        Event FX delivers indoor-safe Sparkular fountains,
+                        Event SFX delivers indoor-safe Sparkular fountains,
                         850 PSI CO2 smoke jets, RGB laser domes, and floral blasts for weddings,
                         college fests, and stadium concerts across India.
                       </p>
@@ -251,9 +251,6 @@ export default function App() {
                           <h3 className="font-headline-md text-headline-md uppercase text-white">
                             BOOK ON WHATSAPP IN 1 CLICK
                           </h3>
-                          <p className="font-body-sm text-body-sm text-on-surface-variant">
-                            Open daily {EVENTFX_INFO.hours} at Anantha Towers, NH 66, Padubidri.
-                          </p>
                         </div>
 
                         <div className="p-4 rounded-xl bg-surface-container-lowest border border-white/[0.06] flex items-center justify-between gap-3">
@@ -276,7 +273,7 @@ export default function App() {
                         <div className="flex flex-col sm:flex-row gap-3">
                           <a
                             href={`${EVENTFX_INFO.whatsappUrl}?text=${encodeURIComponent(
-                              'Hi Event FX! I would like to inquire about stage special effects for my upcoming event.'
+                              'Hi Event SFX! I would like to inquire about stage special effects for my upcoming event.'
                             )}`}
                             target="_blank"
                             rel="noopener noreferrer"
@@ -365,8 +362,8 @@ export default function App() {
 
                   {activePage === 'works' && (
                     <>
-                      <PortfolioSection />
                       <VideoReelSection variant="dark" />
+                      <PortfolioSection />
                     </>
                   )}
 

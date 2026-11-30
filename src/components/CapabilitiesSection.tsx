@@ -265,7 +265,7 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
               CURATED SHOW COMBINATIONS
             </span>
             <h2 className="font-headline-lg text-headline-lg uppercase text-[#121317]">
-              READY-TO-BOOK EVENT FX PACKAGES
+              READY-TO-BOOK EVENT SFX PACKAGES
             </h2>
             <p className="font-body-md text-body-md text-[#4b5563] max-w-2xl">
               Load a pre-configured multi-effect package directly into our booking form and

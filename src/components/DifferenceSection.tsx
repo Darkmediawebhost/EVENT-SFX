@@ -20,7 +20,7 @@ const COMPARISON_ROWS = [
   {
     feature: 'On-Site Execution',
     standard: 'Drop-off equipment without dedicated tech',
-    eventFx: 'Trained Event FX crew handling setup, firing & wrap',
+    eventFx: 'Trained Event SFX crew handling setup, firing & wrap',
   },
   {
     feature: 'Track Record',

@@ -149,13 +149,11 @@ export const VIDEO_REELS: VideoReelItem[] = [
 ];
 
 export const EVENTFX_INFO = {
-  brand: 'EVENT FX',
+  brand: 'EVENT SFX',
   subtitle: 'Event Special Effects',
   established: '5+ Years',
-  address: 'Ground Floor, Anantha Towers, NH 66, Padubidri, Karnataka 574111, India',
   phonePrimary: '+91 87922 48494',
   phoneSecondary: '+91 74113 33494',
-  hours: 'Mon – Sun: 9:00 AM – 11:00 PM',
   instagram: '@event_sfx',
   instagramUrl: 'https://www.instagram.com/event_sfx/',
   whatsappUrl: 'https://wa.me/918792248494',

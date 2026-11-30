@@ -24,7 +24,7 @@ export const TourReelModal: React.FC<TourReelModalProps> = ({ open, onClose }) =
           id="reel-modal"
           role="dialog"
           aria-modal="true"
-          aria-label="Event FX Live Showreel Player"
+          aria-label="Event SFX Live Showreel Player"
         >
           <motion.div
             initial={{ opacity: 0, scale: 0.96, y: 12 }}
@@ -38,7 +38,7 @@ export const TourReelModal: React.FC<TourReelModalProps> = ({ open, onClose }) =
               <div className="flex items-center gap-space-xs">
                 <span className="w-2.5 h-2.5 rounded-full bg-primary-container animate-pulse" />
                 <span className="font-label-md text-label-md uppercase tracking-wider text-on-surface">
-                  Event FX Master Showreel • {currentReel.number}. {currentReel.title}
+                  Event SFX Master Showreel • {currentReel.number}. {currentReel.title}
                 </span>
               </div>
               <button

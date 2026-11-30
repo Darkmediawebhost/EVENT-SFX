@@ -24,7 +24,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectPage }) => {
                 />
               ) : (
                 <span className="font-headline-sm text-headline-sm uppercase text-on-surface">
-                  EVENT <span className="text-primary-container">FX</span>
+                  EVENT <span className="text-primary-container">SFX</span>
                 </span>
               )}
             </div>
@@ -35,7 +35,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectPage }) => {
             </p>
             <div className="flex items-center gap-space-md pt-space-xs">
               <div className="px-space-sm py-1 rounded bg-surface-container-high font-label-sm text-label-sm text-primary uppercase">
-                5+ Years • Event FX
+                5+ Years • Event SFX
               </div>
               <div className="px-space-sm py-1 rounded bg-surface-container-high font-label-sm text-label-sm text-primary uppercase">
                 Safety-First Pyro
@@ -97,16 +97,12 @@ export const Footer: React.FC<FooterProps> = ({ onSelectPage }) => {
 
           <div className="lg:col-span-3 flex flex-col gap-space-sm">
             <span className="font-label-lg text-label-lg uppercase tracking-wider text-primary">
-              Padubidri HQ &amp; Booking
+              Booking
             </span>
             <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-              {EVENTFX_INFO.address}
-              <br />
               Phone: {EVENTFX_INFO.phonePrimary} / {EVENTFX_INFO.phoneSecondary}
               <br />
               Email: {EVENTFX_INFO.email}
-              <br />
-              {EVENTFX_INFO.hours}
             </p>
             <div className="flex flex-wrap items-center gap-2 pt-space-xs">
               <a
@@ -131,38 +127,9 @@ export const Footer: React.FC<FooterProps> = ({ onSelectPage }) => {
 
         <div className="pt-space-lg border-t border-white/[0.06] flex flex-col md:flex-row items-center justify-between gap-space-md bg-surface-container-lowest">
           <p className="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">
-            © {new Date().getFullYear()} EVENT FX. ALL RIGHTS RESERVED.
+            © {new Date().getFullYear()} EVENT SFX. ALL RIGHTS RESERVED.
           </p>
-          <div className="flex items-center gap-space-lg font-label-sm text-label-sm uppercase text-on-surface-variant">
-            <button
-              type="button"
-              onClick={() => onSelectPage('menu')}
-              className="hover:text-on-surface transition-colors cursor-pointer"
-            >
-              12-Effect Menu
-            </button>
-            <button
-              type="button"
-              onClick={() => onSelectPage('about')}
-              className="hover:text-on-surface transition-colors cursor-pointer"
-            >
-              Why Choose Us
-            </button>
-            <button
-              type="button"
-              onClick={() => onSelectPage('works')}
-              className="hover:text-on-surface transition-colors cursor-pointer"
-            >
-              Artist Portfolio
-            </button>
-            <button
-              type="button"
-              onClick={() => onSelectPage('contact')}
-              className="hover:text-on-surface transition-colors cursor-pointer"
-            >
-              Direct Booking
-            </button>
-          </div>
+          
         </div>
       </div>
     </footer>

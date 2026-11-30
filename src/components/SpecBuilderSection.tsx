@@ -102,38 +102,32 @@ export const SpecBuilderSection: React.FC<SpecBuilderSectionProps> = ({
             </div>
             <div className="min-w-0">
               <div className="font-label-sm text-label-sm uppercase text-on-surface-variant">
-                Email &amp; Hours
+                Email
               </div>
               <a
                 href={`mailto:${EVENTFX_INFO.email}`}
-                className="block font-body-sm text-body-sm font-semibold text-on-surface hover:text-primary transition-colors truncate"
+                className="block font-body-sm text-body-sm font-semibold text-on-surface hover:text-primary transition-colors break-all"
               >
                 {EVENTFX_INFO.email}
               </a>
-              <div className="font-body-sm text-xs text-on-surface-variant">
-                {EVENTFX_INFO.hours}
-              </div>
             </div>
           </div>
 
           <div className="flex items-center gap-space-md p-4 sm:p-space-md rounded-xl bg-surface-container-low border border-white/[0.07]">
             <div className="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary shrink-0">
-              <span className="material-symbols-outlined">location_on</span>
+              <span className="material-symbols-outlined">photo_camera</span>
             </div>
-            <div>
+            <div className="min-w-0">
               <div className="font-label-sm text-label-sm uppercase text-on-surface-variant">
-                Padubidri HQ (NH 66)
-              </div>
-              <div className="font-body-sm text-body-sm font-medium text-on-surface">
-                Anantha Towers, Padubidri
+                Instagram
               </div>
               <a
                 href={EVENTFX_INFO.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block font-body-sm text-xs text-primary hover:underline mt-0.5"
+                className="inline-block font-body-sm text-body-sm font-semibold text-primary hover:underline mt-0.5 break-all"
               >
-                Instagram: {EVENTFX_INFO.instagram}
+                {EVENTFX_INFO.instagram}
               </a>
             </div>
           </div>

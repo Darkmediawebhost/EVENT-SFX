@@ -44,14 +44,14 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onSelectPage }) => {
             {!logoError ? (
               <img
                 src="/assets/aistudio/Event_SFX_39bb422a.png"
-                alt="Event FX — Event Special Effects"
+                alt="Event SFX — Event Special Effects"
                 onError={() => setLogoError(true)}
                 className="h-9 sm:h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
               />
             ) : (
               <div className="flex flex-col text-left">
                 <span className="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface leading-none">
-                  EVENT <span className="text-primary-container">FX</span>
+                  EVENT <span className="text-primary-container">SFX</span>
                 </span>
                 <span className="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant leading-tight">
                   EVENT SPECIAL EFFECTS
@@ -94,7 +94,7 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onSelectPage }) => {
             onClick={() => handleLinkClick('contact')}
             className="hidden sm:inline-flex items-center gap-space-xs bg-primary-container hover:bg-secondary-container text-on-primary-container font-label-md text-label-md uppercase tracking-widest px-space-lg py-3 rounded-lg shadow-[0_0_20px_rgba(229,9,20,0.45)] hover:shadow-[0_0_30px_rgba(229,9,20,0.75)] transition-all whitespace-nowrap cursor-pointer"
           >
-            <span>Book Event FX</span>
+            <span>Book Event SFX</span>
             <span className="material-symbols-outlined text-sm">bolt</span>
           </button>
 
@@ -149,7 +149,7 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onSelectPage }) => {
               onClick={() => handleLinkClick('contact')}
               className="mt-space-xs w-full inline-flex items-center justify-center gap-space-xs bg-primary-container hover:bg-secondary-container text-on-primary-container font-label-md text-label-md uppercase tracking-widest px-space-lg py-3 rounded-lg cursor-pointer"
             >
-              <span>Book Event FX</span>
+              <span>Book Event SFX</span>
               <span className="material-symbols-outlined text-sm">bolt</span>
             </button>
           </motion.div>
