@@ -8,7 +8,7 @@ interface HeroSectionProps {
 }
 
 const HUD_METRICS = [
-  { value: '5+', suffix: 'YRS', label: '5+ Years Experience', accent: true },
+  { value: '5+', suffix: 'YRS', label: ' Experience', accent: true },
   { value: '1,500+', label: 'Concerts & Grand Weddings', accent: false },
   { value: '20+', label: 'Celebrity & Band Acts', accent: true },
   { value: '100%', label: 'Safety-First Pyro Crew', accent: false },
